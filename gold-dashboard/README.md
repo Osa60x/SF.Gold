@@ -2,8 +2,8 @@
 
 لوحة مستقلة (مشروع منفصل) تعرض سعر الذهب العالمي لحظيًا بالريال السعودي، مع مخطط تاريخي تفاعلي، وحاسبة قيمة ذهب، وحاسبة زكاة. صفحة ثابتة كاملة تعمل على GitHub Pages.
 
-- **الرابط المباشر:** https://osa60x.github.io/sabaaek-gold-dashboard/
-- **المستودع:** https://github.com/Osa60x/sabaaek-gold-dashboard
+- **الرابط المباشر:** https://osa60x.github.io/SF.Gold/gold-dashboard/
+- **المستودع:** https://github.com/Osa60x/SF.Gold/tree/main/gold-dashboard
 
 ![لمحة عن اللوحة](assets/og-image.png)
 
