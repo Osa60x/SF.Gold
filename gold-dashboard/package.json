@@ -1,0 +1,11 @@
+{
+  "name": "sabaaek-gold-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "لوحة أسعار الذهب — سبائك الفخامة: سعر حي، مخطط تاريخي، حاسبة ذهب وزكاة (عربي RTL)",
+  "scripts": {
+    "test": "node --test tests/gold-math.test.js tests/ui-contract.test.js",
+    "preview": "python3 -m http.server 8140"
+  },
+  "license": "MIT"
+}
